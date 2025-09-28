@@ -1,0 +1,73 @@
+.navbar {
+  display: flex;                /* включаем flexbox */
+  justify-content: space-between; /* логотип слева, ссылки справа */
+  align-items: center;           /* вертикальное выравнивание */
+  padding: 15px 30px;
+  background-color: #333;
+  color: #fff;
+}
+.nav-links {
+  display: flex;
+  gap: 20px; /* расстояние между ссылками */
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  color: #ff9800;
+  transition: 0.3s;
+}
+
+/* Контейнер для карточек */
+.card-container {
+  display: flex;       /* Flexbox для расположения в ряд */
+  gap: 20px;           /* расстояние между карточками */
+  padding: 30px;
+  justify-content: center; /* выравнивание по центру */
+}
+
+/* Карточка */
+.card {
+  flex: 1;                     /* карточки равной ширины */
+  padding: 20px;
+  background: #f4f4f4;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover-эффект */
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Заголовки и текст */
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Кнопка */
+.card button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #333;
+  color: white;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #ff9800;
+}

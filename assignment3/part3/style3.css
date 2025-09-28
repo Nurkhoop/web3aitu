@@ -1,0 +1,158 @@
+/* ====== Общие стили ====== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f4f6f8;
+}
+
+/* Шапка */
+/* ====== Header ====== */
+/* ====== Header ====== */
+header {
+  background: #1e2a78; /* тёмно-синий */
+  padding: 20px 50px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Контейнер навигации */
+nav {
+  display: flex;
+  justify-content: space-between; /* логотип слева, меню справа */
+  align-items: center;
+}
+
+/* Логотип */
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+}
+.logo span {
+  color: #ffcc00; /* выделим слово Portfolio жёлтым */
+}
+
+/* Меню */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 16px;
+  background: #3949ab;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background: #ffcc00;
+  color: #1a237e;
+}
+
+
+/* ====== Основная часть (Grid) ====== */
+main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ====== Общий стиль для карточек ====== */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+/* ====== Проекты ====== */
+.projects {
+  display: grid;
+  gap: 20px;
+}
+
+.projects h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.project-card {
+  background: #fdfdfd;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.project-card h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+.project-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.project-card button {
+  align-self: flex-start;
+  padding: 8px 12px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.project-card button:hover {
+  background: #2980b9;
+}
+
+/* ====== Sidebar (About Me) ====== */
+.sidebar h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #2c3e50;
+  border-bottom: 2px solid #e67e22;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.sidebar p {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.5;
+}
+/* ====== Footer ====== */
+footer {
+  background: #3438b3;
+  border-top: 1px solid #ddd;
+  color: #ffffff;
+  text-align: center;
+  padding: 5px 0;      /* делаем поуже футер */
+  margin-top: auto;
+  display: flex;        /* включаем flex для центрирования */
+  justify-content: center; 
+  align-items: center;  /* вертикальное центрирование */
+}
